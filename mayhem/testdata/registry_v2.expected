@@ -1,0 +1,6 @@
+format version: 2
+embedding size: 8
+encoder family: voicedetect:ecapa:x:8
+encoder weights: sha256:0000000000000000000000000000000000000000000000000000000000000000
+speakers: 1
+  ada

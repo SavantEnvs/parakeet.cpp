@@ -1,0 +1,14 @@
+# BuildKit uses this file instead of the root .dockerignore for `-f mayhem/Dockerfile`.
+# Upstream's root .dockerignore drops .git and every *.gguf; the commit image needs the
+# full history (grader) and the two VAD models committed under mayhem/models/.
+/build*/
+.venv
+.cache
+models/*
+!models/MANIFEST.md
+benchmarks/audio/
+benchmarks/models/
+benchmarks/media/
+__pycache__/
+*.pyc
+third_party/.ggml-patch.lock

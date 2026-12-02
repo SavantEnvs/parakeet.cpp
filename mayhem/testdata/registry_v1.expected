@@ -1,0 +1,7 @@
+format version: 1
+embedding size: 8
+encoder family: (none)
+encoder weights: (none)
+speakers: 2
+  ada
+  bob

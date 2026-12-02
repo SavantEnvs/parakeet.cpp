@@ -1,0 +1,9 @@
+project: savantenvs/parakeet.cpp
+target: vad-ultra
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vad-ultra/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vad_ultra
+    libfuzzer: true
+    timeout: 10

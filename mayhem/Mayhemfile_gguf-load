@@ -1,0 +1,9 @@
+project: savantenvs/parakeet.cpp
+target: gguf-load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gguf-load/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gguf_load
+    libfuzzer: true
+    timeout: 10
